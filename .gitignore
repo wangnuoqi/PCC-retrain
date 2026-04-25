@@ -1,0 +1,25 @@
+﻿# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据集
+*.npy
+*.npz
+
+# 日志、输出
+*.csv
+*.txt
+*.json
+
+# 模型权重
+*.pth
+*.pt
+*.ckpt
+*.pkl
+
+# 系统
+.DS_Store
+.idea/
+.vscode/
